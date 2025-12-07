@@ -1,0 +1,4 @@
+Mazid, mazid@aiub.edu, CS, Masters
+Mazid,mazid@gmail.com,MATH,Bachelors
+boss,mazid@gmail.com,CS,Post Doc
+SHahariar,shjjsjsjas,CS,Bachelors
